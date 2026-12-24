@@ -1,0 +1,26 @@
+{
+  "siteUrl": "https://lvillaverde.com",
+  "siteName": "Leandro Villaverde",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Leandro Villaverde | Product Designer for Enterprise & SaaS",
+      "description": "Portfolio of Leandro Villaverde, a Product Designer with 15+ years of experience in enterprise software, SaaS solutions and data-informed design."
+    },
+    {
+      "path": "/From-Hypothesis-to-Product-A-Lean-UX-Journey-in-the-Argentine-Market",
+      "title": "Me Sirve: A Lean UX Case Study | Leandro Villaverde",
+      "description": "How we created Me Sirve, an app designed for the Argentine market that connects local shops and buyers with nearby deals, using Lean UX."
+    },
+    {
+      "path": "/Design-Thinking-in-Action-Creating-a-SaaS-EdTech-App",
+      "title": "Design Thinking for a SaaS EdTech App | Leandro Villaverde",
+      "description": "A step-by-step look at how we used Design Thinking to build an intuitive and impactful SaaS application for the education sector."
+    },
+    {
+      "path": "/One-Month-Big-Changes-Ux-Ui-And-Design-System",
+      "title": "UX, UI and Design System Redesign | Leandro Villaverde",
+      "description": "How we redesigned an existing interface in one month: better usability, a refined visual language and a Design System adapted to new needs."
+    }
+  ]
+}

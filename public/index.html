@@ -26,7 +26,24 @@
   <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#000000" />
-  <meta name="description" content="Web site created using create-react-app" />
+  <!-- data-seo tags are updated per page by src/components/Seo.js and scripts/prerender.js -->
+  <meta data-seo="description" name="description"
+    content="Portfolio of Leandro Villaverde, a Product Designer with 15+ years of experience in enterprise software, SaaS solutions and data-informed design." />
+  <link data-seo="canonical" rel="canonical" href="https://lvillaverde.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Leandro Villaverde" />
+  <meta data-seo="og:title" property="og:title" content="Leandro Villaverde | Product Designer for Enterprise &amp; SaaS" />
+  <meta data-seo="og:description" property="og:description"
+    content="Portfolio of Leandro Villaverde, a Product Designer with 15+ years of experience in enterprise software, SaaS solutions and data-informed design." />
+  <meta data-seo="og:url" property="og:url" content="https://lvillaverde.com/" />
+  <meta name="twitter:card" content="summary" />
+  <style>
+    /* Pre-rendered markup is for crawlers; the app replaces it on load. */
+    #root[data-prerendered] { opacity: 0; }
+  </style>
+  <noscript>
+    <style>#root[data-prerendered] { opacity: 1; }</style>
+  </noscript>
   <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
   <!--
       manifest.json provides metadata used when your web app is installed on a
@@ -47,7 +64,7 @@
       work correctly both with client-side routing and a non-root public URL.
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
-  <title>Leandro Villaverde's Portfolio</title>
+  <title>Leandro Villaverde | Product Designer for Enterprise &amp; SaaS</title>
 </head>
 
 <body class="page-background">

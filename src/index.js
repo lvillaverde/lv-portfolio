@@ -4,7 +4,17 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+// Old links used hash routing (lvillaverde.com/#/Some-Case). Send them to the real URL.
+if (window.location.hash.startsWith('#/')) {
+  window.history.replaceState(null, '', window.location.hash.slice(1));
+}
+
+// The static pages ship pre-rendered markup for crawlers, kept invisible (see
+// public/index.html) so visitors don't see it flash before the app renders.
+const rootElement = document.getElementById('root');
+rootElement.removeAttribute('data-prerendered');
+
+const root = ReactDOM.createRoot(rootElement);
 root.render(
   <React.StrictMode>
     <App />

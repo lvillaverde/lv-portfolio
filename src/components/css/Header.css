@@ -18,14 +18,14 @@ header.header {
     max-width: var(--max-width);
 }
 
-.header h1 {
+.header .header-brand-name {
     font-family: var(--font-heading);
     font-weight: 900;
     font-size: 1.5em;
     color: var(--dark-default-text);
 }
 
-.header h1 span {
+.header .header-brand-name span {
     color: var(--dark-primary-text);
 }
 

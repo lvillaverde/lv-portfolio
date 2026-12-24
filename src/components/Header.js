@@ -37,7 +37,7 @@ function Header() {
         <header className="header" ref={menu}>
             <div className="header-container">
                 <a href="/" onClick={handleHomeClick} className="header-brand">
-                    <h1>Leandro<span> Villaverde</span></h1>
+                    <div className="header-brand-name">Leandro<span> Villaverde</span></div>
                 </a>
                 <Menu />
             </div>
